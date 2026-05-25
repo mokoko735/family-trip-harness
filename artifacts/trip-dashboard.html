@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🏝️ 제주도 여행 대시보드</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: 'Segoe UI', 'Apple SD Gothic Neo', sans-serif; }
+    .check-item input:checked + label { text-decoration: line-through; color: #9ca3af; }
+    .timeline-dot { min-width: 2rem; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen">
+
+  <!-- 헤더 -->
+  <header class="bg-gradient-to-r from-cyan-500 to-blue-600 text-white shadow-lg">
+    <div class="max-w-4xl mx-auto px-4 py-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-bold">🏝️ 제주도 여행 계획</h1>
+          <p class="text-cyan-100 mt-1 text-sm sm:text-base">동갑내기 성인 남성 3인 · 2박 3일 · 6월 초</p>
+        </div>
+        <div class="flex gap-2 flex-wrap">
+          <span class="bg-white/20 rounded-full px-3 py-1 text-sm font-medium">👨‍👨‍👦 3인</span>
+          <span class="bg-white/20 rounded-full px-3 py-1 text-sm font-medium">📅 2박 3일</span>
+          <span class="bg-white/20 rounded-full px-3 py-1 text-sm font-medium">💰 300만원</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-4 py-6 space-y-6">
+
+    <!-- 요약 카드 4개 -->
+    <section>
+      <h2 class="text-lg font-bold text-slate-700 mb-3">📊 여행 요약</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+        <div class="bg-white rounded-xl shadow-sm p-4 border-t-4 border-cyan-400">
+          <p class="text-xs text-slate-400 mb-1">예상 총비용</p>
+          <p class="text-xl font-bold text-cyan-600">178~243만원</p>
+          <p class="text-xs text-green-500 mt-1">✅ 예산 내 여유 있음</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm p-4 border-t-4 border-blue-400">
+          <p class="text-xs text-slate-400 mb-1">1인당 예상</p>
+          <p class="text-xl font-bold text-blue-600">55~81만원</p>
+          <p class="text-xs text-slate-400 mt-1">예산 100만원/인</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm p-4 border-t-4 border-emerald-400">
+          <p class="text-xs text-slate-400 mb-1">숙소</p>
+          <p class="text-lg font-bold text-emerald-600">애월 풀빌라</p>
+          <p class="text-xs text-slate-400 mt-1">2박 · 3인실</p>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm p-4 border-t-4 border-amber-400">
+          <p class="text-xs text-slate-400 mb-1">액티비티</p>
+          <p class="text-lg font-bold text-amber-600">카약 + ATV</p>
+          <p class="text-xs text-slate-400 mt-1">사전 예약 필수</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 주의 배너 -->
+    <div class="bg-amber-50 border border-amber-300 rounded-xl p-4">
+      <h3 class="font-bold text-amber-700 mb-2">✋ 사람이 직접 해야 할 일</h3>
+      <ul class="text-sm text-amber-800 space-y-1">
+        <li>• 출발 날짜 확정 후 <strong>항공권 즉시 예매</strong> (조기 예매 저렴)</li>
+        <li>• <strong>숙소·렌터카·카약·ATV</strong> 예약 (6월 성수기 전 서둘러)</li>
+        <li>• Day 2 저녁 대비 <strong>대리운전 앱 미리 설치</strong></li>
+        <li>• 렌터카 드라이버 <strong>운전면허증 반드시 지참</strong></li>
+        <li>• 용머리해안 방문 전 <strong>물때(조석) 확인</strong></li>
+      </ul>
+    </div>
+
+    <!-- 일정표 -->
+    <section>
+      <h2 class="text-lg font-bold text-slate-700 mb-3">📅 3일 일정표</h2>
+      <div class="space-y-4">
+
+        <!-- Day 1 -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+          <div class="bg-cyan-500 text-white px-4 py-3 flex items-center gap-2">
+            <span class="text-lg">✈️</span>
+            <div>
+              <span class="font-bold">Day 1</span>
+              <span class="text-cyan-100 text-sm ml-2">입도 · 동쪽 탐방</span>
+            </div>
+          </div>
+          <div class="p-4 space-y-3">
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-cyan-100 text-cyan-700 rounded-md px-2 py-1">08:00</span>
+              <p class="text-sm pt-1">김포공항 집합 · 탑승 수속 (출발 1시간 30분 전)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-cyan-100 text-cyan-700 rounded-md px-2 py-1">10:20</span>
+              <p class="text-sm pt-1">제주공항 도착 · 렌터카 수령</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-emerald-100 text-emerald-700 rounded-md px-2 py-1">11:00</span>
+              <p class="text-sm pt-1">🍜 <strong>점심: 고기국수</strong> — 제주시 연동 (1인 ~10,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-slate-100 text-slate-600 rounded-md px-2 py-1">13:00</span>
+              <p class="text-sm pt-1">🌋 <strong>만장굴</strong> — 세계 최장 용암동굴 탐방 (1인 4,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-blue-100 text-blue-700 rounded-md px-2 py-1">15:00</span>
+              <p class="text-sm pt-1">🚣 <strong>카약·SUP 체험</strong> — 사전 예약 필수 (1인 ~35,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-emerald-100 text-emerald-700 rounded-md px-2 py-1">18:30</span>
+              <p class="text-sm pt-1">🦞 <strong>저녁: 동문시장 해산물·회</strong> — 시장 야외 취식</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-purple-100 text-purple-700 rounded-md px-2 py-1">20:30</span>
+              <p class="text-sm pt-1">🏠 숙소 체크인 (애월 풀빌라) · 야간 수영</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+          <div class="bg-blue-500 text-white px-4 py-3 flex items-center gap-2">
+            <span class="text-lg">🏍️</span>
+            <div>
+              <span class="font-bold">Day 2</span>
+              <span class="text-blue-100 text-sm ml-2">서귀포 · 액티비티 풀코스</span>
+            </div>
+          </div>
+          <div class="p-4 space-y-3">
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-emerald-100 text-emerald-700 rounded-md px-2 py-1">08:00</span>
+              <p class="text-sm pt-1">☕ <strong>아침: 애월 카페거리 브런치</strong> — 인생샷 명소</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-slate-100 text-slate-600 rounded-md px-2 py-1">10:00</span>
+              <p class="text-sm pt-1">🌊 <strong>주상절리대</strong> — 절벽·바다 절경 (1인 2,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-blue-100 text-blue-700 rounded-md px-2 py-1">11:00</span>
+              <p class="text-sm pt-1">🏖️ <strong>중문 해수욕장</strong> — 6월 수영 가능</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-emerald-100 text-emerald-700 rounded-md px-2 py-1">13:00</span>
+              <p class="text-sm pt-1">🐟 <strong>점심: 서귀포 갈치조림</strong> (1인 ~18,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-orange-100 text-orange-700 rounded-md px-2 py-1">14:30</span>
+              <p class="text-sm pt-1">🏍️ <strong>ATV 라이딩</strong> — 사전 예약 필수 (1인 ~40,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-slate-100 text-slate-600 rounded-md px-2 py-1">16:30</span>
+              <p class="text-sm pt-1">🪨 <strong>용머리해안 트레킹</strong> — 물때 확인 필수 ⚠️</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-emerald-100 text-emerald-700 rounded-md px-2 py-1">19:30</span>
+              <p class="text-sm pt-1">🐷 <strong>저녁: 흑돼지 구이</strong> — 제주 1번 필수 (1인 ~35,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-purple-100 text-purple-700 rounded-md px-2 py-1">21:30</span>
+              <p class="text-sm pt-1">🍻 제주 원도심 바 투어 — <span class="text-red-500 font-medium">대리운전 앱 필수</span></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div class="bg-white rounded-xl shadow-sm overflow-hidden">
+          <div class="bg-emerald-500 text-white px-4 py-3 flex items-center gap-2">
+            <span class="text-lg">🌿</span>
+            <div>
+              <span class="font-bold">Day 3</span>
+              <span class="text-emerald-100 text-sm ml-2">북서부 드라이브 · 귀환</span>
+            </div>
+          </div>
+          <div class="p-4 space-y-3">
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-blue-100 text-blue-700 rounded-md px-2 py-1">09:30</span>
+              <p class="text-sm pt-1">🌊 <strong>협재해수욕장 산책</strong> — 에메랄드 바다·비양도 뷰</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-green-100 text-green-700 rounded-md px-2 py-1">10:30</span>
+              <p class="text-sm pt-1">🌿 <strong>새별오름 트레킹</strong> — 왕복 약 1시간</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-emerald-100 text-emerald-700 rounded-md px-2 py-1">12:00</span>
+              <p class="text-sm pt-1">🦑 <strong>점심: 한치물회</strong> — 6월 제철 별미 (1인 ~15,000원)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-slate-100 text-slate-600 rounded-md px-2 py-1">13:30</span>
+              <p class="text-sm pt-1">🚗 렌터카 반납 (공항 근처)</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-cyan-100 text-cyan-700 rounded-md px-2 py-1">15:00</span>
+              <p class="text-sm pt-1">✈️ 제주공항 탑승 수속</p>
+            </div>
+            <div class="flex gap-3 items-start">
+              <span class="timeline-dot text-center text-xs font-mono bg-cyan-100 text-cyan-700 rounded-md px-2 py-1">16:30</span>
+              <p class="text-sm pt-1">🛫 제주 → 김포 출발 · 17:40 도착·해산</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 예산 표 -->
+    <section>
+      <h2 class="text-lg font-bold text-slate-700 mb-3">💰 예산 계획표 (3인 합계)</h2>
+      <div class="bg-white rounded-xl shadow-sm overflow-x-auto">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-slate-50 text-slate-500 text-left">
+              <th class="px-4 py-3 font-semibold">항목</th>
+              <th class="px-4 py-3 font-semibold text-right">최소</th>
+              <th class="px-4 py-3 font-semibold text-right">최대</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="px-4 py-3">✈️ 항공 (왕복)</td><td class="px-4 py-3 text-right">420,000원</td><td class="px-4 py-3 text-right">600,000원</td></tr>
+            <tr><td class="px-4 py-3">🏠 숙소 (2박)</td><td class="px-4 py-3 text-right">300,000원</td><td class="px-4 py-3 text-right">560,000원</td></tr>
+            <tr><td class="px-4 py-3">🚗 렌터카 + 주유</td><td class="px-4 py-3 text-right">260,000원</td><td class="px-4 py-3 text-right">320,000원</td></tr>
+            <tr><td class="px-4 py-3">🍽️ 식비 (3일)</td><td class="px-4 py-3 text-right">400,000원</td><td class="px-4 py-3 text-right">460,000원</td></tr>
+            <tr><td class="px-4 py-3">🏄 액티비티 + 입장료</td><td class="px-4 py-3 text-right">219,000원</td><td class="px-4 py-3 text-right">309,000원</td></tr>
+            <tr><td class="px-4 py-3">🚕 대리운전 + 예비비</td><td class="px-4 py-3 text-right" colspan="2">180,000원</td></tr>
+            <tr class="bg-blue-50 font-bold">
+              <td class="px-4 py-3 text-blue-700">합계</td>
+              <td class="px-4 py-3 text-right text-blue-700">1,779,000원</td>
+              <td class="px-4 py-3 text-right text-blue-700">2,429,000원</td>
+            </tr>
+            <tr class="bg-green-50">
+              <td class="px-4 py-3 text-green-700 font-semibold">예산 여유</td>
+              <td class="px-4 py-3 text-right text-green-700 font-semibold">+1,221,000원</td>
+              <td class="px-4 py-3 text-right text-green-700 font-semibold">+571,000원</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-slate-400 mt-2 px-1">※ 항공권은 날짜 확정 후 재계산 권장. 1인당 예상 55~81만원.</p>
+    </section>
+
+    <!-- 예산 여유 활용 -->
+    <section>
+      <h2 class="text-lg font-bold text-slate-700 mb-3">✨ 예산 여유 활용 옵션</h2>
+      <div class="grid sm:grid-cols-3 gap-3">
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 border-cyan-400">
+          <p class="font-bold text-sm">🤿 스쿠버다이빙 추가</p>
+          <p class="text-cyan-600 font-semibold mt-1">+240,000~360,000원</p>
+          <p class="text-xs text-slate-400 mt-1">제주 바다 특별 경험 · 예약 필수</p>
+          <span class="text-xs bg-cyan-100 text-cyan-700 rounded-full px-2 py-0.5 mt-2 inline-block">⭐⭐⭐ 강추</span>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 border-emerald-400">
+          <p class="font-bold text-sm">🏝️ 마라도 당일 여행</p>
+          <p class="text-emerald-600 font-semibold mt-1">+90,000원</p>
+          <p class="text-xs text-slate-400 mt-1">대한민국 최남단 인증 + 짜장면</p>
+          <span class="text-xs bg-emerald-100 text-emerald-700 rounded-full px-2 py-0.5 mt-2 inline-block">⭐⭐ 시간 여유 시</span>
+        </div>
+        <div class="bg-white rounded-xl shadow-sm p-4 border-l-4 border-purple-400">
+          <p class="font-bold text-sm">🏡 숙소 업그레이드</p>
+          <p class="text-purple-600 font-semibold mt-1">+100,000~200,000원</p>
+          <p class="text-xs text-slate-400 mt-1">프라이빗 풀·오션뷰 업그레이드</p>
+          <span class="text-xs bg-purple-100 text-purple-700 rounded-full px-2 py-0.5 mt-2 inline-block">⭐⭐ 분위기 up</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 체크리스트 -->
+    <section>
+      <h2 class="text-lg font-bold text-slate-700 mb-3">✅ 준비 체크리스트 <span class="text-sm font-normal text-slate-400">(클릭하면 완료 처리)</span></h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+
+        <!-- 예약 확인 -->
+        <div class="bg-white rounded-xl shadow-sm p-4">
+          <h3 class="font-bold text-sm text-slate-600 mb-3 pb-2 border-b">📋 예약 확인</h3>
+          <div class="space-y-2">
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c1" class="w-4 h-4 accent-cyan-500"><label for="c1" class="text-sm cursor-pointer">항공권 (왕복) 예매</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c2" class="w-4 h-4 accent-cyan-500"><label for="c2" class="text-sm cursor-pointer">숙소 (애월 풀빌라 3인실) 예약</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c3" class="w-4 h-4 accent-cyan-500"><label for="c3" class="text-sm cursor-pointer">렌터카 (중형 SUV) 예약</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c4" class="w-4 h-4 accent-cyan-500"><label for="c4" class="text-sm cursor-pointer">카약·SUP 사전 예약</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c5" class="w-4 h-4 accent-cyan-500"><label for="c5" class="text-sm cursor-pointer">ATV 체험 사전 예약</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c6" class="w-4 h-4 accent-cyan-500"><label for="c6" class="text-sm cursor-pointer">대리운전 앱 설치</label></div>
+          </div>
+        </div>
+
+        <!-- 서류 -->
+        <div class="bg-white rounded-xl shadow-sm p-4">
+          <h3 class="font-bold text-sm text-slate-600 mb-3 pb-2 border-b">📄 서류 (3인 각자)</h3>
+          <div class="space-y-2">
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c7" class="w-4 h-4 accent-blue-500"><label for="c7" class="text-sm cursor-pointer">신분증 (주민등록증 or 운전면허증)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c8" class="w-4 h-4 accent-blue-500"><label for="c8" class="text-sm cursor-pointer">항공권 예약 확인서</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c9" class="w-4 h-4 accent-blue-500"><label for="c9" class="text-sm cursor-pointer">숙소 예약 확인서</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c10" class="w-4 h-4 accent-blue-500"><label for="c10" class="text-sm cursor-pointer">렌터카 예약 확인서 + 운전면허증</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c11" class="w-4 h-4 accent-blue-500"><label for="c11" class="text-sm cursor-pointer">카약·ATV 예약 확인서</label></div>
+          </div>
+        </div>
+
+        <!-- 짐 -->
+        <div class="bg-white rounded-xl shadow-sm p-4">
+          <h3 class="font-bold text-sm text-slate-600 mb-3 pb-2 border-b">👜 짐 목록</h3>
+          <div class="space-y-2">
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c12" class="w-4 h-4 accent-emerald-500"><label for="c12" class="text-sm cursor-pointer">상의 3벌 + 반팔 위주</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c13" class="w-4 h-4 accent-emerald-500"><label for="c13" class="text-sm cursor-pointer">하의 3벌 (반바지 + 트레킹 가능 1벌)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c14" class="w-4 h-4 accent-emerald-500"><label for="c14" class="text-sm cursor-pointer">수영복 (풀빌라·카약·해수욕)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c15" class="w-4 h-4 accent-emerald-500"><label for="c15" class="text-sm cursor-pointer">운동화 (트레킹·ATV용)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c16" class="w-4 h-4 accent-emerald-500"><label for="c16" class="text-sm cursor-pointer">선크림 SPF 50+ · 모자 · 선글라스</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c17" class="w-4 h-4 accent-emerald-500"><label for="c17" class="text-sm cursor-pointer">방수 파우치 (카약 시 폰 보호)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c18" class="w-4 h-4 accent-emerald-500"><label for="c18" class="text-sm cursor-pointer">보조배터리 + 멀티탭</label></div>
+          </div>
+        </div>
+
+        <!-- 상비약·기타 -->
+        <div class="bg-white rounded-xl shadow-sm p-4">
+          <h3 class="font-bold text-sm text-slate-600 mb-3 pb-2 border-b">💊 상비약 · 기타</h3>
+          <div class="space-y-2">
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c19" class="w-4 h-4 accent-red-400"><label for="c19" class="text-sm cursor-pointer">소화제 (맛집 과식 대비)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c20" class="w-4 h-4 accent-red-400"><label for="c20" class="text-sm cursor-pointer">두통약</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c21" class="w-4 h-4 accent-red-400"><label for="c21" class="text-sm cursor-pointer">밴드·상처 연고 (ATV·트레킹 대비)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c22" class="w-4 h-4 accent-red-400"><label for="c22" class="text-sm cursor-pointer">세면도구 (펜션 제공 여부 확인)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c23" class="w-4 h-4 accent-red-400"><label for="c23" class="text-sm cursor-pointer">수건 (여분 1장 — 해수욕장용)</label></div>
+            <div class="check-item flex items-center gap-2"><input type="checkbox" id="c24" class="w-4 h-4 accent-red-400"><label for="c24" class="text-sm cursor-pointer">용머리해안 물때(조석) 확인</label></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- D-Day 타임라인 -->
+    <section>
+      <h2 class="text-lg font-bold text-slate-700 mb-3">⏰ 준비 타임라인</h2>
+      <div class="grid sm:grid-cols-4 gap-3">
+        <div class="bg-red-50 border border-red-200 rounded-xl p-3">
+          <p class="font-bold text-red-600 text-sm mb-2">D-30</p>
+          <ul class="text-xs text-red-700 space-y-1">
+            <li>• 날짜 최종 확정</li>
+            <li>• 항공권 예매</li>
+            <li>• 숙소 예약</li>
+            <li>• 렌터카 예약</li>
+          </ul>
+        </div>
+        <div class="bg-orange-50 border border-orange-200 rounded-xl p-3">
+          <p class="font-bold text-orange-600 text-sm mb-2">D-7</p>
+          <ul class="text-xs text-orange-700 space-y-1">
+            <li>• 카약·ATV 예약</li>
+            <li>• 짐 1차 점검</li>
+            <li>• 상비약 구비</li>
+            <li>• 대리운전 앱 설치</li>
+          </ul>
+        </div>
+        <div class="bg-yellow-50 border border-yellow-200 rounded-xl p-3">
+          <p class="font-bold text-yellow-600 text-sm mb-2">D-1</p>
+          <ul class="text-xs text-yellow-700 space-y-1">
+            <li>• 짐 최종 점검</li>
+            <li>• 기기 완충</li>
+            <li>• 예약 확인서 저장</li>
+            <li>• 물때 확인</li>
+          </ul>
+        </div>
+        <div class="bg-green-50 border border-green-200 rounded-xl p-3">
+          <p class="font-bold text-green-600 text-sm mb-2">당일</p>
+          <ul class="text-xs text-green-700 space-y-1">
+            <li>• 신분증 확인 (3인)</li>
+            <li>• 항공권 확인</li>
+            <li>• 운전면허 확인</li>
+            <li>• 1시간 30분 전 공항</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="text-center text-xs text-slate-400 py-4 border-t border-slate-200">
+      <p>🤖 trip-planning-orchestrator 하네스 생성 · 2026-05-22</p>
+      <p class="mt-1">최종 확정 및 예약은 사람이 직접 진행하세요.</p>
+    </footer>
+
+  </main>
+</body>
+</html>

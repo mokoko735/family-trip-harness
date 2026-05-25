@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(pip install pymupdf -q)",
+      "PowerShell(python -c \"import fitz; print\\('fitz OK'\\)\")",
+      "PowerShell(winget install --id GitHub.cli -e --accept-source-agreements --accept-package-agreements)"
+    ]
+  }
+}

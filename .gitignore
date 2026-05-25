@@ -1,0 +1,12 @@
+# 로컬 환경 설정 (선택적으로 제외)
+# .claude/settings.local.json
+
+# OS 생성 파일
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 에디터 임시 파일
+*.swp
+*.swo
+*~
